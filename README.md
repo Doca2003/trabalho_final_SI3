@@ -46,4 +46,4 @@ python jogo.py demo   # roda o melhor carro salvo, sem treinar
 ![Evolução do fitness](evolucao_fitness.png)
 
 
-- [Nome 3]
+- [Nome 3
